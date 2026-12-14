@@ -15,7 +15,6 @@ arXiv link and code coming soon.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [USPTO Patent RAG](https://github.com/yogiyu1/uspto-patent-rag) | Course project, team of three. A retrieval-augmented system that finds prior-art patents for a new application and drafts a novelty analysis. I built the evaluation side: IR metrics (P@K, R@K, MRR, MAP) with unit tests, the ground-truth schema, retrieval and BERTScore evaluation with error analysis, and hybrid BM25 + embedding search fused by Reciprocal Rank Fusion. | Python, PostgreSQL + pgvector, OpenAI embeddings, FastAPI |
-| [GoalPilot](https://github.com/YizhangCao/goalpilot) | Course project. A planning app: a deterministic planner proposes time blocks around your calendar, and nothing is saved until you approve it in a review queue. CI runs unit, integration and Playwright end-to-end tests. [Live demo](https://goalpilot-chi.vercel.app) | Next.js, TypeScript, Prisma, PostgreSQL, Auth.js, Vercel |
 | [JabRef](https://github.com/JabRef/jabref/pull/14135) | Open-source contribution to the JabRef reference manager: parameterized the tests in `AuthorTest` and `AuthorListTest` (merged). | Java, JUnit |
 
 ### Industry
@@ -25,4 +24,4 @@ arXiv link and code coming soon.
 
 ### Tools
 
-Python, PyTorch, scikit-learn · TypeScript, Java, C++, SQL · Docker, AWS, FastAPI, Flask, React, MongoDB, PostgreSQL
+Python, PyTorch, scikit-learn · Java, C++, SQL · Docker, AWS, FastAPI, Flask, React, MongoDB, PostgreSQL
